@@ -1,0 +1,188 @@
+import { Demand, Expert, Case } from '../types';
+
+export const mockExperts: Expert[] = [
+  {
+    id: 'e1',
+    name: '张技术',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Zhang',
+    title: '全栈AI开发专家',
+    skills: ['Python', 'LLM', 'LangChain'],
+    cases: 45,
+    rating: 4.9,
+    intro: '专注企业级AI Agent开发，曾主导多个大型电商AI客服项目。',
+  },
+  {
+    id: 'e2',
+    name: '王工',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Wang',
+    title: '数据分析专家',
+    skills: ['PyTorch', 'TensorFlow', 'NLP'],
+    cases: 32,
+    rating: 4.8,
+    intro: '精通自然语言处理与情感分析，为多家金融机构提供风控模型。',
+  },
+  {
+    id: 'e3',
+    name: '陈老师',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Chen',
+    title: '视觉算法工程师',
+    skills: ['OpenCV', 'YOLO', 'Stable Diffusion'],
+    cases: 28,
+    rating: 5.0,
+    intro: '擅长图像识别与生成式AI，拥有多项计算机视觉专利。',
+  },
+  {
+    id: 'e4',
+    name: '刘经理',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Liu',
+    title: 'AI产品经理',
+    skills: ['产品设计', '业务建模', '提示词工程'],
+    cases: 56,
+    rating: 4.7,
+    intro: '连接业务与技术的桥梁，擅长将复杂业务需求转化为AI解决方案。',
+  },
+  {
+    id: 'e5',
+    name: '赵工',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Zhao',
+    title: '后端架构师',
+    skills: ['Go', 'Docker', 'Kubernetes'],
+    cases: 12,
+    rating: 4.9,
+    intro: '保障AI服务的高可用与高并发，处理千万级并发请求经验。',
+  },
+  {
+    id: 'e6',
+    name: '孙工',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Sun',
+    title: '前端交互专家',
+    skills: ['React', 'Three.js', 'Web3'],
+    cases: 21,
+    rating: 4.6,
+    intro: '致力于打造极致的AI交互体验，让复杂的数据可视化变得简单直观。',
+  },
+];
+
+const now = new Date('2026-05-14T14:25:00');
+const hoursAgo = (h: number) => new Date(now.getTime() - h * 60 * 60 * 1000);
+const daysAgo = (d: number) => new Date(now.getTime() - d * 24 * 60 * 60 * 1000);
+
+export const mockDemands: Demand[] = [
+  {
+    id: 'd1',
+    title: '电商平台AI客服系统',
+    description: '需要接入大模型实现7x24小时自动应答，支持多轮对话与意图识别。',
+    budget: '￥5000-10000',
+    time: '2024-05-10',
+    status: 'pending',
+    tags: ['NLP', '大模型', '电商'],
+    dispatchType: 'public',
+    createdAt: hoursAgo(48), // 已发布48小时，有2人申请
+    applicants: 2,
+  },
+  {
+    id: 'd2',
+    title: '金融风控数据分析模型',
+    description: '针对贷款申请数据进行风险评估，输出信用得分与风险等级。',
+    budget: '￥15000-30000',
+    time: '2024-05-12',
+    status: 'ongoing',
+    tags: ['数据分析', '金融', '机器学习'],
+    dispatchType: 'system',
+    createdAt: daysAgo(5),
+    applicants: 0,
+  },
+  {
+    id: 'd3',
+    title: '智能图像识别小程序',
+    description: '通过拍照识别植物种类并给出养护建议，需要支持离线识别。',
+    budget: '￥3000-5000',
+    time: '2024-05-08',
+    status: 'completed',
+    tags: ['计算机视觉', '移动端', '植物识别'],
+    dispatchType: 'public',
+    createdAt: daysAgo(10),
+    applicants: 3,
+  },
+  {
+    id: 'd4',
+    title: '企业知识库AI助手',
+    description: '基于企业内部文档构建问答系统，支持PDF、Word等多种格式。',
+    budget: '￥8000-12000',
+    time: '2024-05-11',
+    status: 'pending',
+    tags: ['RAG', '知识库', '企业应用'],
+    dispatchType: 'public',
+    createdAt: hoursAgo(30), // 已发布30小时，无人申请 → 超时
+    applicants: 0,
+  },
+  {
+    id: 'd5',
+    title: 'AI视频剪辑工具',
+    description: '自动提取视频精彩片段并添加字幕与背景音乐，支持批量处理。',
+    budget: '￥20000-50000',
+    time: '2024-05-09',
+    status: 'cancelled',
+    tags: ['视频处理', '生成式AI', '工具类'],
+    dispatchType: 'system',
+    createdAt: daysAgo(15),
+    applicants: 0,
+  },
+  {
+    id: 'd6',
+    title: '智能排课系统',
+    description: '利用遗传算法解决学校排课冲突问题，支持多种约束条件。',
+    budget: '￥10000-15000',
+    time: '2024-05-13',
+    status: 'pending',
+    tags: ['算法优化', '教育', '排课'],
+    dispatchType: 'system',
+    createdAt: hoursAgo(2), // 系统派单，刚发布不久
+    applicants: 0,
+  },
+  {
+    id: 'd7',
+    title: '企业ERP系统重构升级',
+    description: '对现有ERP系统进行微服务架构重构，提升系统并发能力与稳定性。',
+    budget: '￥50000-80000',
+    time: '2024-05-12',
+    status: 'pending',
+    tags: ['ERP', 'Java', '微服务'],
+    dispatchType: 'system',
+    createdAt: hoursAgo(72), // 系统派单，已派单72小时（超时）
+    applicants: 0,
+  },
+  {
+    id: 'd8',
+    title: '连锁门店会员管理系统',
+    description: '需要开发一套多门店会员积分、储值、优惠券统一管理系统，支持总部统一管控。',
+    budget: '￥15000-25000',
+    time: '2024-05-11',
+    status: 'pending',
+    tags: ['小程序', '会员体系', 'SaaS'],
+    dispatchType: 'public',
+    createdAt: hoursAgo(60), // 公开广场已发布60小时，无人申请 → 超时
+    applicants: 0,
+  },
+];
+
+export const mockCases: Case[] = [
+  {
+    id: 'c1',
+    title: 'AI客服机器人 · 某电商平台',
+    description: '实现7×24h自动应答，转化率提升30%，人工成本降低50%。',
+    industry: '电商',
+  },
+  {
+    id: 'c2',
+    title: '智能数据分析系统 · 某金融平台',
+    description: '实时风控预警，识别准确率达98%，大幅降低坏账率。',
+    industry: '金融',
+  },
+  {
+    id: 'c3',
+    title: 'AI辅助创作平台 · 某自媒体工作室',
+    description: '文案生成速度提升10倍，内容爆款率提高40%。',
+    industry: '内容创作',
+  },
+];

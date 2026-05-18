@@ -1,0 +1,22 @@
+{
+  "routes": [
+    { "path": "/visitor/home", "src": "src/pages/visitor/Home.tsx" },
+    { "path": "/visitor/demand-square", "src": "src/pages/visitor/DemandSquare.tsx" },
+    { "path": "/visitor/tech-market", "src": "src/pages/visitor/TechMarket.tsx" },
+    { "path": "/visitor/profile", "src": "src/pages/visitor/Profile.tsx" },
+    { "path": "/requester/ai-post", "src": "src/pages/requester/AiPost.tsx" },
+    { "path": "/requester/my-demands", "src": "src/pages/requester/MyDemands.tsx" },
+    { "path": "/requester/profile", "src": "src/pages/requester/Profile.tsx" },
+    { "path": "/requester/tech-market", "src": "src/pages/visitor/TechMarket.tsx" },
+    { "path": "/technician/home", "src": "src/pages/technician/Home.tsx" },
+    { "path": "/technician/demand-square", "src": "src/pages/technician/DemandSquare.tsx" },
+    { "path": "/technician/my-orders", "src": "src/pages/technician/MyOrders.tsx" },
+    { "path": "/technician/profile", "src": "src/pages/requester/Profile.tsx" }
+  ],
+  "components": [
+    { "name": "BottomTabBar", "src": "src/components/layout/BottomTabBar.tsx" },
+    { "name": "AppLayout", "src": "src/components/layout/AppLayout.tsx" },
+    { "name": "DemandCard", "src": "src/components/shared/DemandCard.tsx" },
+    { "name": "ExpertCard", "src": "src/components/shared/ExpertCard.tsx" }
+  ]
+}

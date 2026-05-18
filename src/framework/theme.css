@@ -1,0 +1,52 @@
+:root {
+  --app-background: 240 67% 99%;        /* #FAFAFE */
+  --app-surface: 245 57% 97%;           /* #F5F4FC */
+  --app-foreground: 245 47% 25%;        /* #26215C */
+  --app-muted-foreground: 55 3% 52%;    /* #888780 */
+  --app-border: 252 25% 92%;            /* #E8E6F0 */
+  --app-primary-color: 245 59% 67%;     /* #7F77DD */
+  --app-primary-foreground: 0 0% 100%;
+  --app-accent-pink: 340 60% 58%;       /* #D4537E */
+  --app-accent-teal: 162 52% 75%;       /* #9FE1CB */
+}
+
+:root {
+  --background: var(--app-background);
+  --foreground: var(--app-foreground);
+  --card: var(--app-surface);
+  --card-foreground: var(--app-foreground);
+  --popover: var(--app-surface);
+  --popover-foreground: var(--app-foreground);
+  --primary: var(--app-primary-color);
+  --primary-foreground: var(--app-primary-foreground);
+  --secondary: 245 50% 95%;
+  --secondary-foreground: 245 47% 25%;
+  --muted: 245 30% 92%;
+  --muted-foreground: var(--app-muted-foreground);
+  --accent: 340 20% 95%;
+  --accent-foreground: 340 60% 40%;
+  --border: var(--app-border);
+  --input: var(--app-border);
+  --ring: var(--app-primary-color);
+  --radius: 1rem;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+}
+
+/* Subtle surface utilities */
+.glass {
+  background: rgba(245, 244, 252, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(232, 230, 240, 0.5);
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #7F77DD 0%, #D4537E 100%);
+}
+
+.brand-text-gradient {
+  background: linear-gradient(135deg, #7F77DD 0%, #D4537E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
